@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Siva Ranjini | Data Analytics Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:#f1f5f9;
+}
+
+nav{
+    position:fixed;
+    width:100%;
+    background:rgba(15,23,42,0.9);
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    backdrop-filter:blur(10px);
+    z-index:1000;
+}
+
+nav h2{
+    color:#38bdf8;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+
+nav ul li a{
+    color:#f1f5f9;
+    text-decoration:none;
+    font-weight:500;
+}
+
+nav ul li a:hover{
+    color:#38bdf8;
+}
+
+section{
+    min-height:100vh;
+    padding:120px 10%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.hero{
+    text-align:center;
+}
+
+.hero h1{
+    font-size:48px;
+    color:#38bdf8;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:20px;
+    color:#94a3b8;
+}
+
+.btn{
+    margin-top:30px;
+    padding:12px 30px;
+    background:#38bdf8;
+    border:none;
+    color:#0f172a;
+    font-weight:600;
+    border-radius:30px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#0ea5e9;
+    transform:scale(1.05);
+}
+
+.card{
+    background:#1e293b;
+    padding:25px;
+    margin-top:20px;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 25px rgba(56,189,248,0.3);
+}
+
+h2{
+    margin-bottom:20px;
+    color:#38bdf8;
+}
+
+ul{
+    margin-left:20px;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#0f172a;
+    color:#94a3b8;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>Siva Ranjini</h2>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <h1>Hi, I'm Siva Ranjini 👋</h1>
+    <p>Data Analytics Enthusiast | Python Learner | Future Global Professional</p>
+    <button class="btn">Download Resume</button>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+        <p>
+            I am a Computer Science student at Queen Mary’s College, Chennai.
+            Passionate about transforming data into meaningful insights.
+            Currently building real-world analytics projects and improving
+            my technical & communication skills for global career opportunities.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="card">
+        <ul>
+            <li>Python Programming</li>
+            <li>Data Analytics & Visualization</li>
+            <li>R Programming</li>
+            <li>Excel & Data Cleaning</li>
+            <li>Basic Web Development</li>
+        </ul>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="card">
+        <h3>Car Data Analysis Project</h3>
+        <p>
+            Cleaned, analyzed and visualized a large synthetic car dataset.
+            Generated insights using Python & data visualization tools.
+        </p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <div class="card">
+        <p>Email: yourmail@gmail.com</p>
+        <p>Phone: 812454XXXX</p>
+        <button class="btn">Let’s Connect</button>
+    </div>
+</section>
+
+<footer>
+    © 2026 Siva Ranjini | Designed with passion 💙
+</footer>
+
+</body>
+</html>
